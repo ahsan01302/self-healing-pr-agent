@@ -1,0 +1,17 @@
+{
+  "name": "self-healing-pr-agent",
+  "displayName": "Self-Healing PR Agent",
+  "version": "0.1.0",
+  "description": "Find, patch and verify fixes in a network-isolated Docker sandbox: AST hybrid RAG, diff security guards and a /self-heal-pr skill backed by 3 MCP tools.",
+  "author": {
+    "name": "Self-Healing PR Agent maintainers"
+  },
+  "license": "MIT",
+  "keywords": ["code-review", "self-healing", "mcp", "langgraph", "sandbox", "pull-request"],
+  "mcpServers": {
+    "self-healing-pr-agent": {
+      "command": "self-healing-pr-agent",
+      "args": ["mcp"]
+    }
+  }
+}
